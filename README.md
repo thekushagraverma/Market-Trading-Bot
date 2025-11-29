@@ -1,4 +1,4 @@
-# 🔮 Polymarket Copy Trading Bot
+# 🔮 Polymarket Copy Trading Telegram Bot
 
 A simple Python bot that monitors top traders on [Polymarket](https://polymarket.com/) and sends real-time alerts to Telegram whenever they make a new bet.
 
